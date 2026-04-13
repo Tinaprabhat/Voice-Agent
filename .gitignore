@@ -1,0 +1,146 @@
+# =============================================================
+# Voice AI Agent — .gitignore
+# =============================================================
+
+
+# -------------------------------------------------------------
+# Secrets & environment
+# -------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+secrets.json
+
+
+# -------------------------------------------------------------
+# Python
+# -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Type checker caches
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+
+# -------------------------------------------------------------
+# Project-specific data & generated files
+# -------------------------------------------------------------
+
+# Sandboxed output files (keep the placeholder, not the content)
+output/*
+!output/.gitkeep
+
+# Calendar data (user-specific, should not be committed)
+calendar_events.json
+
+# Log files
+logs/
+*.log
+
+# Gradio temp / cache
+gradio_cached_examples/
+__pycache__/
+
+
+# -------------------------------------------------------------
+# OS
+# -------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+
+# -------------------------------------------------------------
+# Editors & IDEs
+# -------------------------------------------------------------
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# JetBrains (PyCharm, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Vim / Neovim
+*.swp
+*.swo
+Session.vim
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Emacs
+\#*\#
+.\#*
+
+
+# -------------------------------------------------------------
+# Temporary & misc
+# -------------------------------------------------------------
+*.tmp
+*.bak
+*.orig
+*.rej
+.cache/
+tmp/
+temp/
